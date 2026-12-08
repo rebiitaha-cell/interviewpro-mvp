@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "wondel-skills": {
+      "type": "http",
+      "url": "https://skills.wondel.ai/mcp"
+    }
+  }
+}
